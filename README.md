@@ -18,7 +18,7 @@
 ![Twilio](https://img.shields.io/badge/Twilio-voice_calls-F22F46?logo=twilio&logoColor=white)
 
 [What it does](#what-it-does) · [How the AI works](#how-the-ai-works) · [Architecture](#architecture) ·
-[Run it](#getting-started) · [Team](#team) · [Roadmap](#roadmap)
+[Run it](#getting-started) · [Roadmap](#roadmap)
 
 </div>
 
@@ -189,15 +189,6 @@ EXPO_PUBLIC_API_URL=http://<your-computer's-LAN-IP>:5000 npx expo start
 ```
 
 Scan the QR code with **Expo Go** on Android or iOS. The phone and the computer must be on the same network.
-
-## Team
-
-Built in a team at Hack-a-Sol 2025.
-
-| Member | Contribution |
-|--------|--------------|
-| [@Redhair-Shannks](https://github.com/Redhair-Shannks) | AI services: the Gemini memory quiz, flashcards and companion chatbot; Hindi/English reminder extraction and the Twilio call system; DeepFace face matching |
-| [@AbhiRanjan33](https://github.com/AbhiRanjan33), [@menon107](https://github.com/menon107) | React Native app and integration |
 
 ## Roadmap
 
